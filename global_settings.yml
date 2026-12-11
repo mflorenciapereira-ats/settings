@@ -1,2 +1,4 @@
 object_type: global_settings
-overrides: {}
+overrides:
+    "aggregates.dynamicTables.enabled": "true"
+    "aggregates.create.compression.threshold": 0.1
